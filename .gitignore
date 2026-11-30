@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[ocd]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.pytest_cache/
+.ruff_cache/
+
+# Advent of Code personal inputs
+input.txt
+**/input.txt
+
+# Local files
+.DS_Store
+.env
